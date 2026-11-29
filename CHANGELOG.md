@@ -1,3 +1,9 @@
+## [3.0.5](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.4...v3.0.5) (2026-11-29)
+
+### Bug Fixes
+
+- update dependencies and pnpm tooling ([#266](https://github.com/FrecksterGIT/bc-kanji-practice/issues/266)) ([07d8e7f](https://github.com/FrecksterGIT/bc-kanji-practice/commit/07d8e7f1184619960e8e79ba783fdfdcfe7b28c7))
+
 ## [3.0.4](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.3...v3.0.4) (2026-11-22)
 
 ### Bug Fixes
