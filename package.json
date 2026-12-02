@@ -15,7 +15,7 @@
     "e2e:record": "UPDATE_HAR=1 playwright test e2e/record.setup.ts && vpx e2e/scripts/sanitize-har.ts"
   },
   "dependencies": {
-    "@fontsource-variable/noto-sans-jp": "^5.3.1",
+    "@fontsource-variable/noto-sans-jp": "5.3.1",
     "idb": "8.0.4",
     "nanoid": "6.0.2",
     "react": "19.3.1",
@@ -39,7 +39,7 @@
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "playwright": "catalog:",
     "semantic-release": "26.0.1",
     "tailwindcss": "4.3.5",
@@ -47,5 +47,12 @@
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
-  "packageManager": "pnpm@12.23.0"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.0.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1"
 }
