@@ -1,3 +1,9 @@
+## [3.0.7](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.6...v3.0.7) (2026-12-03)
+
+### Bug Fixes
+
+- **deps:** maintenance updates ([#268](https://github.com/FrecksterGIT/bc-kanji-practice/issues/268)) ([3730c29](https://github.com/FrecksterGIT/bc-kanji-practice/commit/3730c2997c9147f8b7b0faaeb1f030b82488ddf5))
+
 ## [3.0.6](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.5...v3.0.6) (2026-12-02)
 
 ### Bug Fixes
