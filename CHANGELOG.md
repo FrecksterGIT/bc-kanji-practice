@@ -1,3 +1,9 @@
+## [3.0.9](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.8...v3.0.9) (2026-12-16)
+
+### Bug Fixes
+
+- **deps-dev:** bump semantic-release from 26.0.1 to 26.0.2 ([#269](https://github.com/FrecksterGIT/bc-kanji-practice/issues/269)) ([fcda2c8](https://github.com/FrecksterGIT/bc-kanji-practice/commit/fcda2c880d3890c7575c65396c0d9607c8254855))
+
 ## [3.0.8](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.7...v3.0.8) (2026-12-06)
 
 ## [3.0.7](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.6...v3.0.7) (2026-12-03)
