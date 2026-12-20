@@ -202,7 +202,7 @@ catalogs:
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@8.4.4000
   playwright: 1.65.2
-  playwright-core: 1.65.2
+  playwright-core: 1.66.0
 
 importers:
 
@@ -2303,8 +2303,8 @@ packages:
     resolution: {integrity: sha512-C+VUP+8jis7EsQZIhDYmS5qlNtjv2yP4SNtjXK9AP1ZcTRlnSfuumaTnRfYZnYgUUYVIKqL0fRvmUGDV2fmp6g==}
     engines: {node: '>=4'}
 
-  playwright-core@1.65.2:
-    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
+  playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -3055,12 +3055,12 @@ snapshots:
   '@playwright/cli@0.1.25':
     dependencies:
       playwright: 1.65.2
-      playwright-core: 1.65.2
+      playwright-core: 1.66.0
 
   '@playwright/mcp@0.0.86':
     dependencies:
       playwright: 1.65.2
-      playwright-core: 1.65.2
+      playwright-core: 1.66.0
 
   '@playwright/test@1.65.2':
     dependencies:
@@ -4314,11 +4314,11 @@ snapshots:
       find-up: 2.1.0
       load-json-file: 4.0.0
 
-  playwright-core@1.65.2: {}
+  playwright-core@1.66.0: {}
 
   playwright@1.65.2:
     dependencies:
-      playwright-core: 1.65.2
+      playwright-core: 1.66.0
 
   pngjs@7.0.0: {}
 

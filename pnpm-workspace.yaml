@@ -3,7 +3,7 @@ catalog:
   "@playwright/mcp": 0.0.86
   "@playwright/test": 1.65.2
   playwright: 1.65.2
-  playwright-core: 1.65.2
+  playwright-core: 1.66.0
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
   vite-plus: 1.11.0
 overrides:
