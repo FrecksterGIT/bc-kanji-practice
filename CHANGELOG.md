@@ -1,3 +1,9 @@
+## [3.0.10](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.9...v3.0.10) (2026-12-20)
+
+### Bug Fixes
+
+- apply limitToLearned to the max level cap ([1ea3952](https://github.com/FrecksterGIT/bc-kanji-practice/commit/1ea3952a18ba1ee856388ecdbbe9eeb1bc5254a3))
+
 ## [3.0.9](https://github.com/FrecksterGIT/bc-kanji-practice/compare/v3.0.8...v3.0.9) (2026-12-16)
 
 ### Bug Fixes
