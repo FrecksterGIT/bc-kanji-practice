@@ -22,7 +22,7 @@ export const SessionProvider: FC<UserProviderProps> = ({ children }) => {
     retryUser(persistedSettings.apiKey);
     bumpRetry();
   }, [persistedSettings.apiKey]);
-  const maxLevel = maxLevelFor(user);
+  const maxLevel = maxLevelFor(user, persistedSettings.limitToLearned);
   const level = clampLevel(persistedSettings.level, maxLevel);
 
   useEffect(() => {

@@ -33,6 +33,16 @@ describe("maxLevelFor", () => {
     expect(maxLevelFor(userWithMaxLevel(60))).toBe(60);
   });
 
+  it("caps at the user's level when limiting to learned content", () => {
+    expect(maxLevelFor(userWithMaxLevel(60), true)).toBe(50);
+    expect(maxLevelFor(userWithMaxLevel(3), true)).toBe(3);
+    expect(maxLevelFor(userWithMaxLevel(60), false)).toBe(60);
+  });
+
+  it("ignores limitToLearned when logged out", () => {
+    expect(maxLevelFor(null, true)).toBe(3);
+  });
+
   it("falls back to 3 when logged out", () => {
     expect(maxLevelFor(null)).toBe(3);
   });

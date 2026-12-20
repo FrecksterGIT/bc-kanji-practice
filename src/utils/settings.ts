@@ -19,8 +19,10 @@ export const mergeSettings = (stored?: Partial<PersistedSettings>): PersistedSet
 });
 
 /** Free accounts only have data up to subscription.max_level_granted. */
-export const maxLevelFor = (user: WanikaniUserData | null): number =>
-  user?.subscription?.max_level_granted ?? LOGGED_OUT_MAX_LEVEL;
+export const maxLevelFor = (user: WanikaniUserData | null, limitToLearned = false): number => {
+  const granted = user?.subscription?.max_level_granted ?? LOGGED_OUT_MAX_LEVEL;
+  return user && limitToLearned ? Math.min(granted, user.level) : granted;
+};
 
 export const clampLevel = (level: number, maxLevel: number): number =>
   Math.min(Math.max(level, 1), maxLevel);
